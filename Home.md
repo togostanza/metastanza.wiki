@@ -40,3 +40,18 @@ function format_sparql_json(res) {
 }
 ```
 
+```js
+function keyword_search(json, kw, cols = false) {
+  results = []
+  for row in json {
+    for col in row {
+      // if (! cols.include?(col) { continue }
+      if col.value.match(/kw/) {
+        results.push(row)
+      }
+    }
+  }
+  return results
+}
+```
+
