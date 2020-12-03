@@ -30,3 +30,13 @@ Welcome to the metastanza wiki!
 }
 ```
 
+
+```js
+function format_sparql_json(res) {
+  return {
+    "head": res.head,
+    "body": res.results.bindings
+  }
+}
+```
+
