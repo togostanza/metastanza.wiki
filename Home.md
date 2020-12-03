@@ -6,7 +6,7 @@ Welcome to the metastanza wiki!
     "vars": [ "key1", "key2", "key3", "key4", "key5",... ],
     "levels": [ "Key 1", "Key 2", "Key 3", "Key 4", "Key 5", ... ],
     "order": [ 0, 1, 2, -1, 4, 3, ... ]
-  }
+  },
   "body": [
     "key1": { "value": "val1", "type": "uri|literal", "datatype": "integer" },
     "key2": { "value": "val2", "type": "uri|literal", "datatype": "integer" },
