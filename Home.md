@@ -22,6 +22,8 @@ Welcome to the metastanza wiki!
       "key4": { "value": "val2-4", "type": "uri|literal", "datatype": "integer" },
       "key5": { "value": "val2-5", "type": "uri|literal", "datatype": "integer" },
         :  
+     },
+        :
   ]
 }
 ```
