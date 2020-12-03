@@ -4,9 +4,10 @@ Welcome to the metastanza wiki!
 {
   "head": {
     "vars": [ "key1", "key2", "key3", "key4", "key5", ... ],
-    "labels": [ "Key 1", "Key 2", "Key 3", "Key 4", "Key 5", ... ],
-    "order": [ 0, 1, 2, -1, 4, 3, ... ],
-    "href": [ null, null, "key4", null, null, ... ]  // => <a href="val1-4">va1-3</a>
+    "labels": [ "Key 1", "Key 2", "Key 3", "Key 4", "Key 5", ... ],  // optional
+    "order": [ 0, 1, 2, -1, 4, 3, ... ],                             // optional (display:none for -1)
+    "href": [ null, null, "key4", null, null, ... ]                  // optional => <a href="val1-4">va1-3</a>
+    "rowspan": [ false, true, true, true, false, ... ]               // optional 
   },
   "body": [
     {
