@@ -15,7 +15,7 @@ Welcome to the metastanza wiki!
       "key2": { "value": "val1-2", "type": "uri|literal", "datatype": "integer" },
       "key3": { "value": "val1-3", "type": "uri|literal", "datatype": "integer" },
       "key4": { "value": "val1-4", "type": "uri|literal", "datatype": "integer" },
-      "key5": { "value": "val1-5", "type": "uri|literal", "datatype": "integer" },
+      "key5": { "value": "val1-5", "type": "uri|literal", "datatype": "integer", "value_html": "<div class=\"foo-style\">val1-5</div>" },
         :
     }, {
       "key1": { "value": "val2-1", "type": "uri|literal", "datatype": "integer" },
