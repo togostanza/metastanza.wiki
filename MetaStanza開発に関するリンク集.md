@@ -18,7 +18,7 @@ MetaStanza開発に際し、確認するリンクをまとめています。
 こちらに随時開発中のスタンザを更新していく
 
 **サンプルデータ**
- * [SPARQlist](https://app.clickup.com/908008/v/b/sh/2)
+ * [SPARQlist](http://togostanza.org/sparqlist/)
 
 
 **開発に際するタスク**
