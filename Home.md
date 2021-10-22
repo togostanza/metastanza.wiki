@@ -3,6 +3,7 @@ Welcome to the metastanza wiki!
 ## 2021年度のTODO
 
 Slack https://sparqlthon.slack.com/archives/C01BMU5BX7S/p1632271888077400 から、要優先順位などを整理追記
++ 藤澤さんの要望 https://sparqlthon.slack.com/archives/C01BMU5BX7S/p1633077535032200
 
 
 ### 可視化パターン
