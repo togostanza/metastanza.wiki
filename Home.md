@@ -45,16 +45,15 @@ Welcome to the metastanza wiki!
     * ベン図の配置などを自動でよしなに描画、線や色などのスタイル、イベントなどは、d3で自由に描画できるよう？です。
     * 該当ClickUP：https://app.clickup.com/t/9qw6vr
   * 例: https://sparqlthon.slack.com/archives/C01BMU5BX7S/p1629712653091000
-* 地図
-  * 世界地図の国コード指定に、国名指定も加えたいか
-  * 各国の地図の整備
-  * 参考： Nextstrain https://nextstrain.org/community/kkosaki/ncov/japan
 
 TODO
 
 * 地図
   * 緯度経度 Coordmap
   * 地域名 Namedmap
+  * 世界地図の国コード指定に、国名指定も加えたいか
+  * 各国の地図の整備
+  * 参考： Nextstrain https://nextstrain.org/community/kkosaki/ncov/japan
 * 時系列
   * Timeseries
 * グラフ
