@@ -172,6 +172,7 @@ Issues に移行したい
 
 ### Usage-MetaStanza
 任意のWebアプリケーションにおいて、MetaStanzaコンポーネントを使う方法を解説しています。MetaStanzaを埋め込むにあたり、ソフトウェアのインストールなどの事前準備は必要ありません。
+![img2](https://user-images.githubusercontent.com/93106621/138676779-a6b8f6a4-14fa-4f03-b08c-aed651b50b57.jpg)
 
 #### MetaStanzaをWebアプリケーションに埋め込む
 利用するスタンザのヘルプページを開きます。
