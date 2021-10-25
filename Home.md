@@ -204,7 +204,8 @@ ParametersおよびStylesは、スタンザのヘルプページから設定す�
 MetaStanzaに表示させたいデータを渡すためには、以下のParameterを設定します。
 
 * **data-url**
-  MetaStanzaに渡すデータのURLを指定します。
+
+MetaStanzaに渡すデータのURLを指定します。
 ※MetaStanzaがGitHub PagesのHTTPSサーバで提供されているため、データ取得用のURLはSSL化（https://〜）されている必要があります。
 
 
