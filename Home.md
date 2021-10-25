@@ -206,7 +206,6 @@ MetaStanzaに表示させたいデータを渡すためには、以下のParamet
 * **data-url**
 
 MetaStanzaに渡すデータのURLを指定します。
-
 ※MetaStanzaがGitHub PagesのHTTPSサーバで提供されているため、データ取得用のURLはSSL化（https://〜）されている必要があります。
 
 
@@ -218,6 +217,7 @@ MetaStanzaに渡すデータのURLを指定します。
 
 
 * **data-type**
+
 MetaStanzaに渡すデータ形式を指定します。
 MetaStanzaにおいて使用できるデータ形式は、以下のとおりです。
   
