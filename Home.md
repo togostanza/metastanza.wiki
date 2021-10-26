@@ -1,5 +1,7 @@
 Welcome to the metastanza wiki!
 
+* [[MetaStanza開発に関するリンク集]]
+
 ## 2021年度のTODO
 
 ### 可視化パターン
