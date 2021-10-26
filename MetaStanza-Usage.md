@@ -51,13 +51,11 @@ MetaStanzaに渡すデータのURLを指定します。
 
 ### data-type
 
-MetaStanzaに渡すデータ形式を指定します。
-MetaStanzaにおいて使用できるデータ形式は、以下のとおりです。
+MetaStanzaに渡すデータ形式を指定します。MetaStanzaにおいて使用できるデータ形式は、以下のとおりです。
   
-#### JSON `json`
+#### `json` JSON
 
 ```
-
 [
   {
     "key1": "value1-a",
@@ -77,17 +75,16 @@ MetaStanzaにおいて使用できるデータ形式は、以下のとおりで�
 ]
 ```
 
-#### TSV `tsv`
+#### `tsv` TSV
 
 ```
-
 key1  key2  key3  ...
 value1-a value2-a value3-a
 value1-b value2-b value3-b
 value1-c value2-c value3-c
 ```
 
-#### CSV `csv`
+#### `csv` CSV
 
 ```
 key1,key2,key3,...
@@ -96,7 +93,7 @@ value1-b,value2-b,value3-b
 value1-c,value2-c,value3-c
 ```
 
-#### SPARQL Results JSON `sparql-results-json`
+#### `sparql-results-json` SPARQL 1.1 Query Results JSON Format
 
 ```
 {
