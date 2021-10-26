@@ -53,7 +53,7 @@ MetaStanzaに渡すデータのURLを指定します。
 
 MetaStanzaに渡すデータ形式を指定します。MetaStanzaにおいて使用できるデータ形式は、以下のとおりです。
   
-#### `json` JSON
+#### `json` JavaScript Object Notation
 
 ```
 [
@@ -75,7 +75,7 @@ MetaStanzaに渡すデータ形式を指定します。MetaStanzaにおいて使
 ]
 ```
 
-#### `tsv` TSV
+#### `tsv` Tab-separated values
 
 ```
 key1  key2  key3  ...
@@ -84,7 +84,7 @@ value1-b value2-b value3-b
 value1-c value2-c value3-c
 ```
 
-#### `csv` CSV
+#### `csv` Comma-separated values
 
 ```
 key1,key2,key3,...
