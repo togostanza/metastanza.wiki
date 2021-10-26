@@ -54,10 +54,116 @@ MetaStanzaに渡すデータのURLを指定します。
 MetaStanzaに渡すデータ形式を指定します。
 MetaStanzaにおいて使用できるデータ形式は、以下のとおりです。
   
-* JSON: json
-* TSV: tsv
-* CSV: csv
-* SPARQL Results JSON: sparql-results-json
+#### JSON `json`
+
+```
+
+[
+  {
+    "key1": "value1-a",
+    "key2": "value2-a",
+    "key3": "value3-a"
+  },
+  {
+    "key1": "value1-b",
+    "key2": "value2-b",
+    "key3": "value3-b"
+  },
+  {
+    "key1": "value1-c",
+    "key2": "value2-c",
+    "key3": "value3-c"
+  }
+]
+```
+
+#### TSV `tsv`
+
+```
+
+key1  key2  key3  ...
+value1-a value2-a value3-a
+value1-b value2-b value3-b
+value1-c value2-c value3-c
+```
+
+#### CSV `csv`
+
+```
+key1,key2,key3,...
+value1-a,value2-a,value3-a
+value1-b,value2-b,value3-b
+value1-c,value2-c,value3-c
+```
+
+#### SPARQL Results JSON `sparql-results-json`
+
+```
+{
+  "head": {
+    "link": [],
+    "vars": [
+      "key1",
+      "key2",
+      "key3"
+    ]
+  },
+  "results": {
+    "distinct": false,
+    "ordered": true,
+    "bindings": [
+      {
+        "key1": {
+          "type": "typed-literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "value": "value1-a"
+        },
+        "key2": {
+          "type": "uri",
+          "value": "http://example.org/value2-a"
+        },
+        "key3": {
+          "type": "typed-literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "value3-a"
+        }
+      },
+      {
+        "key1": {
+          "type": "typed-literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "value": "value1-b"
+        },
+        "key2": {
+          "type": "uri",
+          "value": "http://example.org/value2-b"
+        },
+        "key3": {
+          "type": "typed-literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "value2-c"
+        }
+      },
+      {
+        "key1": {
+          "type": "typed-literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "value": "value1-c"
+        },
+        "key2": {
+          "type": "uri",
+          "value": "http://example.org/value2-c"
+        },
+        "key3": {
+          "type": "typed-literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "value3-c"
+        }
+      }
+  ]
+ }
+}
+```
 
 ## MetaStanzaの表データにおけるカラムの設定をする
 
