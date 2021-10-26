@@ -1,6 +1,7 @@
 Welcome to the metastanza wiki!
 
 * [[MetaStanza開発に関するリンク集]]
+* [[MetaStanza Usage]]
 
 ## 2021年度のTODO
 
@@ -161,10 +162,6 @@ DONE
 Issues に移行したい
 
 * https://sparqlthon.slack.com/archives/C01BMU5BX7S/p1633056282026300
-
-## ドキュメント
-
-* [[MetaStanza Usage]]
 
 ## MetaStanzaが対応するデータ構造
 
