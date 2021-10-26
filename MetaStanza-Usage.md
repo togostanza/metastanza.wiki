@@ -22,7 +22,7 @@
 * 軸やラベルなどの設定
 * パーツ表示の有無・位置
 
-### （例）Styles（デザイン）として設定できる値の例
+### Styles（デザイン）として設定できる値の例
 
 * 色
 * 線の太さ
@@ -170,6 +170,37 @@ value1-c,value2-c,value3-c
 MetaStanzaの[Pagination table](https://togostanza.github.io/metastanza/pagination-table.html)において、表データのカラムの設定をするためには「columns」のParameterを設定します。
 
 columnsは、以下のようにJSON形式で設定します。
+
+```
+[
+  {
+    "id": "id",
+    "label": "Accession",
+    "link": "uniprot",
+  },
+  {
+    "id": "mnemonic",
+    "label": "Mnemonic"
+  },
+  {
+    "id": "name",
+    "label": "Proteinname",
+    "escape": false
+  },
+  {
+    "id": "mass",
+    "label": "Mass",
+    "type": "number"
+  },
+  {
+    "id": "location_name",
+    "label": "Subcellularlocation",
+    "link": "location_uniprot",
+    "type": "category",
+    "rowspan": true
+  }
+]
+```
 
 各オブジェクトが、ひとつのカラムに該当します。
 
