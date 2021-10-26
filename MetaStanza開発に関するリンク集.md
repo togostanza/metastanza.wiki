@@ -4,13 +4,20 @@ MetaStanza開発に際し、確認するリンクをまとめています。
 
 ## レポジトリ構成
 
-* https://github.com/togostanza/togostanza TogoStanza本体 ← 主にえにしさん
-* https://github.com/togostanza/metastanza TogoStanzaを用いたNoÇodeの可視化 ← 主にPENQEさん
-* https://github.com/togostanza/togostanza-utils 共通機能のライブラリ化 ← 主にえにしさん、あとイベント関係もこちら？
-* https://github.com/togostanza/togostanza-data 共通データ形式のドキュメントとサンプルデータ整備 ← DBCLS側が頑張るべきところ
-* https://github.com/togostanza/togostanza-themes 共通デザインのCSS整備 ← 主にPENQEさん
-* https://github.com/togostanza/openstanza コミュニティ開発のTogoStanza ← 誰でも
-* https://github.com/togostanza/netastanza おもろいネタ募集 ← 誰でも
+* https://github.com/togostanza/togostanza TogoStanza本体
+  * 主にえにしさん
+* https://github.com/togostanza/metastanza TogoStanzaを用いたNoÇodeの可視化
+  * 主にPENQEさん
+* https://github.com/togostanza/togostanza-utils 共通機能のライブラリ化
+  * 主にえにしさん、あとイベント関係もこちら？
+* https://github.com/togostanza/togostanza-data 共通データ形式のドキュメントとサンプルデータ整備
+  * DBCLS側が頑張るべきところ
+* https://github.com/togostanza/togostanza-themes 共通デザインのCSS整備
+  * 主にPENQEさん
+* https://github.com/togostanza/openstanza コミュニティ開発のTogoStanza
+  * 誰でも
+* https://github.com/togostanza/netastanza おもろいネタ募集
+  * 誰でも
 
 ## 開発中のスタンザ
 
