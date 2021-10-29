@@ -285,6 +285,7 @@ escapeが指定されていないカラムは、デフォルト値のtrueが適�
   * **rowspan（任意）**
 任意のカラムにおいて、同じ値が上下に並ぶ際にセルを結合することができます。
 セルの結合（rowspan）する・しないをbooleanで設定します。rowspanが指定されていないカラムは、デフォルト値のfalseが適用されます。
+![09](https://user-images.githubusercontent.com/93106621/139361720-ea4ad6bb-bcd2-4fe1-8ed4-78ab05d6d81a.png)
 
 
 #### MetaStanzaのTree使用データ（Tree）
@@ -298,8 +299,7 @@ rootとなるnodeのオブジェクト
 
 
 ヘルプページのParametersよりnode、およびparent-nodeに該当するプロパティのkeyを設定することで、任意のプロパティを「自身のnode」および「親node」に割り当てることができます。
-
-
+![tree-data](https://user-images.githubusercontent.com/93106621/139361929-d3d7bdbf-51d1-4038-b73c-a66ab3328070.jpg)
 
 
 ### 古いゴミ
