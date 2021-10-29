@@ -168,6 +168,35 @@ Issues に移行したい
 * https://github.com/togostanza/togostanza-data
   * → このレポジトリに標準データ形式のサンプルを整備、ドキュメント化
 
+### Usage-MetaStanza
+任意のWebアプリケーションにおいて、MetaStanzaコンポーネントを使う方法を解説しています。MetaStanzaを埋め込むにあたり、ソフトウェアのインストールなどの事前準備は必要ありません。
+
+#### MetaStanzaをWebアプリケーションに埋め込む
+利用するスタンザのヘルプページを開きます。
+![img2](https://user-images.githubusercontent.com/93106621/139357699-55ccd04f-46db-4ddf-8543-592e552f3879.jpg)
+
+ヘルプページ上のHTMLコードをコピーし、埋め込み先のアプリケーションのHTMLファイルに貼り付けることで、Webアプリケーション上にMetaStanzaを表示させることができます。
+![img3](https://user-images.githubusercontent.com/93106621/139358191-d9690640-0a6d-47f0-9bc6-9b80babf2d8c.jpg)
+
+スタンザのHTMLコードはHTML要素のように扱うことができるため、埋め込み時に任意のclassやidを付与することも可能です。
+
+#### MetaStanzaに任意のParameters・Stylesを設定する
+各スタンザは、スタンザ特有のParameters（パラメータ）とStyles（スタイル）を設定することができます。
+
+設定可能なParametersおよびStylesとして、以下のようなものがあります。
+
+* **（例）Parameters（パラメータ）として設定できる値**
+  * データソース
+  * 軸やラベルなどの設定
+  * パーツ表示の有無・位置
+* **（例）Styles（デザイン）として設定できる値**
+  * 色
+  * 線の太さ
+  * 文字スタイル（フォント・サイズ・文字色など）
+
+ParametersおよびStylesは、スタンザのヘルプページから設定することができます。ヘルプページの、「Customize」タブをクリックすると設定画面を開くことができます。
+
+
 ### 古いゴミ
 
 ```js
