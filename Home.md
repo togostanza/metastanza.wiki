@@ -175,7 +175,6 @@ Issues に移行したい
 
 #### MetaStanzaをWebアプリケーションに埋め込む
 利用するスタンザのヘルプページを開きます。
-![img2](https://user-images.githubusercontent.com/93106621/139357699-55ccd04f-46db-4ddf-8543-592e552f3879.jpg)
 
 ヘルプページ上のHTMLコードをコピーし、埋め込み先のアプリケーションのHTMLファイルに貼り付けることで、Webアプリケーション上にMetaStanzaを表示させることができます。
 ![img3](https://user-images.githubusercontent.com/93106621/139358191-d9690640-0a6d-47f0-9bc6-9b80babf2d8c.jpg)
