@@ -168,6 +168,8 @@ Issues に移行したい
 * https://github.com/togostanza/togostanza-data
   * → このレポジトリに標準データ形式のサンプルを整備、ドキュメント化
 
+## ドキュメント
+
 ### Usage-MetaStanza
 任意のWebアプリケーションにおいて、MetaStanzaコンポーネントを使う方法を解説しています。MetaStanzaを埋め込むにあたり、ソフトウェアのインストールなどの事前準備は必要ありません。
 
