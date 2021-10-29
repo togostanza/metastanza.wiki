@@ -242,6 +242,8 @@ columnsに設定するJSONをカスタマイズすることで、以下の項目
 
 * **カラムの表示順番**
 オブジェクトが記載された順番で、Pagination tableのカラムが並びます。
+![05](https://user-images.githubusercontent.com/93106621/139364702-e8768088-5c38-4a27-80dd-20e04edfd6a6.jpg)
+
 
 * **各カラムの設定**
 Pagination tableの各カラムにおいて、以下の項目を設定することができます。
