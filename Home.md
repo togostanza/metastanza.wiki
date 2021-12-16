@@ -9,9 +9,9 @@ Welcome to the metastanza wiki!
   * PENQE さんからの提案でここの内容を ClickUp に移行することになった
 
 * 2021-11-05 追記
-  * Pagenation table は (i) ボタンとハンバーガーメニューの統合が終わっていない
+  * 済：Pagenation table は (i) ボタンとハンバーガーメニューの統合が終わっていない
   * Pagenation table などでカラムヘッダに HTML を escape しないオプションがほしいというニーズがあった
-  * MetaStanzaを埋め込んでいるHTMLコードそのものを (i) ボタンから取れたらいいという声があった (data-url や columns が埋まったもの）
+  * 済：MetaStanzaを埋め込んでいるHTMLコードそのものを (i) ボタンから取れたらいいという声があった (data-url や columns が埋まったもの）
 
 ### 可視化パターン
 
