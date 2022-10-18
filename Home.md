@@ -1,4 +1,4 @@
-Welcome to the MetaStanza wiki!
+Welcome to the MetaStanza Wiki!
 
 ## Repositories
 
