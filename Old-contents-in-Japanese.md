@@ -1,3 +1,24 @@
+# 備忘録
+
+* 2022年度の計画
+  * 共通 TODO
+   * ELIXIR BHでのコンサル、必要ならスタンザ修正
+  * DBCLS TODO
+    * togostanza-data
+    * metastanza-develの各スタンザごとの残TODO整理
+      * ClickUpからも拾う
+      * パラメータの確認
+    * metastanza-develの完成度のチェック
+  * PENQE TODO
+    * ELIXIR BHで追加要望があれば追加スタンザ開発
+    * metastanza-develのスタンザの完成
+    * 納品までにレポジトリのリネーム・整理
+* 次年度の計画
+  * MetaStanzaでフルスペックのアプリを作ってみる
+  * 入力系のMetaStanza？
+    * MetaStanzaを組み合わせるコンポーザー的なアプリも
+
+## その他
 
 * [[MetaStanza Usage in Japanese]]
 
