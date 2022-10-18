@@ -7,7 +7,9 @@
     * togostanza-data
     * metastanza-develの各スタンザごとの残TODO整理
       * ClickUpからも拾う
+      * 機能性の確認
       * パラメータの確認
+      * デザインの確認
     * metastanza-develの完成度のチェック
   * PENQE TODO
     * ELIXIR BHで追加要望があれば追加スタンザ開発
