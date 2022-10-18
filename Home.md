@@ -24,7 +24,7 @@ Welcome to the MetaStanza Wiki!
 ## Development plan
 
 * Update repositories
-  * 2020-2021 metastanza → metastanza-legacy
+  * metastanza → metastanza-legacy
     * Barchart
     * Hash table
     * Linechart
@@ -36,32 +36,35 @@ Welcome to the MetaStanza Wiki!
     * Scroll table
     * Text
     * Tree
-  * 2022- metastanza-devel → metastanza
+  * metastanza-devel → metastanza
     * Barchart-D3 → Barchart
     * Breadcrumbs
-    * Chord diagram ← (add description)
     * Column tree
-    * Graph 2D arc layout + Graph 2D circle layout → (merge & rename)
-    * Graph 2D force layout → ForceGraph (rename)
-    * Graph 3D circle layout → (rename)
-    * Graph 2D grid layout → (layer by category, not by fixed width)
-    * Graph 3D grid layout → (discontinue?)
+    * Chord diagram + Graph 2D circle layout → Chord diagram (merge & rename)
+    * Graph 2D force layout → Force graph (rename)
+    * Graph 3D circle layout → Layered graph (rename)
     * Hash table → KeyValue
     * Heatmap
     * Linechart-D3 → Linechart
-    * Named map → D3
+    * Named map → (D3)
     * Ontology browser
     * Pagination table + Scroll table → Table (merge & rename)
-    * Piechart → D3
-    * Scatterplot → D3
+    * Piechart → (D3)
+    * Scatterplot → (D3)
     * Scorecard
     * Sunburst
     * Text
-    * Tree-D3
+    * Tree-D3 → Tree
     * Treemap
     * Venn diagram
-  * 2023- metastanza-devel
+  * metastanza-test
+    * Graph 2D arc layout → (discontinue?)
+    * Graph 2D grid layout → (layer by category, not by fixed width)
+    * Graph 3D grid layout → (discontinue?)
     * Test Color Genarator → (move to togostanza-utils)
+    * Axis
+      * Time series → (parse tick label as datetime)
+      * Group by span (color fore/background)
     * under development metastanzas
   * TODO
     * metastanza
