@@ -7,6 +7,55 @@ Welcome to the metastanza wiki!
 
 * [ClickUp](https://app.clickup.com/908008/v/f/7999845) に移動
 
+## 2022年度のTODO
+
+* ClickUp から戻す
+  * metastanza-legacy
+    * Barchart
+    * Hash table
+    * Linechart
+    * Pagination table
+    * Named map
+    * Piechart
+    * Scatterplot
+    * Scorecard
+    * Scroll table
+    * Text
+    * Tree
+  * metastanza
+    * Barchart-D3 → Barchart
+    * Breadcrumbs
+    * Chord diagram description追加
+    * Column tree
+    * Graph 2D arc layout + Graph 2D circle layout → 名前
+    * Graph 2D force layout → 名前 (ForceGraph?)
+　　　　　　　　* Graph 3D circle layout → 名前
+    * Hash table
+    * Heatmap
+    * Linechart-D3 → Linechart
+    * Ontology browser
+    * Pagination table
+    * Scorecard
+    * Scroll table
+    * Sunburst
+    * Text
+    * Tree-D3
+    * Treemap
+    * Venn diagram
+  * metastanza-devel
+    * Graph 2D grid layout → 幅固定ではなくカテゴリ別に改行
+    * Graph 3D grid layout → ディスコン？
+    * Named map → D3化
+    * Piechart → D3化
+    * Scatterplot → D3化
+    * Test Color Genarator
+  * TODO
+    * metastanza
+      * Sankey
+      * Heatmap
+    * openstanza
+      * PopulationPyramid
+
 ## バグ報告
 
 Issues に移行したい
