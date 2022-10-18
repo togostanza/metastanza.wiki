@@ -24,7 +24,7 @@ Welcome to the MetaStanza Wiki!
 ## Development plan
 
 * Update repositories
-  * metastanza-legacy
+  * 2020-2021 metastanza → metastanza-legacy
     * Barchart
     * Hash table
     * Linechart
@@ -36,7 +36,7 @@ Welcome to the MetaStanza Wiki!
     * Scroll table
     * Text
     * Tree
-  * metastanza
+  * 2022- metastanza-devel → metastanza
     * Barchart-D3 → Barchart
     * Breadcrumbs
     * Chord diagram ← (add description)
@@ -44,24 +44,25 @@ Welcome to the MetaStanza Wiki!
     * Graph 2D arc layout + Graph 2D circle layout → (merge & rename)
     * Graph 2D force layout → ForceGraph (rename)
     * Graph 3D circle layout → (rename)
+    * Graph 2D grid layout → (layer by category, not by fixed width)
+    * Graph 3D grid layout → (discontinue?)
     * Hash table → KeyValue
     * Heatmap
     * Linechart-D3 → Linechart
+    * Named map → D3
     * Ontology browser
     * Pagination table + Scroll table → Table (merge & rename)
+    * Piechart → D3
+    * Scatterplot → D3
     * Scorecard
     * Sunburst
     * Text
     * Tree-D3
     * Treemap
     * Venn diagram
-  * metastanza-devel
-    * Graph 2D grid layout → (layer by category, not by fixed width)
-    * Graph 3D grid layout → (discontinue?)
-    * Named map → D3
-    * Piechart → D3
-    * Scatterplot → D3
-    * Test Color Genarator
+    * Test Color Genarator → (refine & rename)
+  * 2023- metastanza-devel
+    * under development metastanzas
   * TODO
     * metastanza
       * Sankey
