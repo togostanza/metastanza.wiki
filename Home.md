@@ -7,7 +7,7 @@ Welcome to the MetaStanza Wiki!
 * https://github.com/togostanza/metastanza
   * MetaStanza (2022-)
 * https://github.com/togostanza/metastanza-legacy
-  * MetaStanza legacy (-2021 version/Vega)
+  * MetaStanza legacy (-2021 version; depends on Vega)
 * https://github.com/togostanza/metastanza-devel
   * MetaStanza under development
 * https://github.com/togostanza/togostanza-utils
