@@ -60,8 +60,8 @@ Welcome to the MetaStanza Wiki!
     * Tree-D3
     * Treemap
     * Venn diagram
-    * Test Color Genarator → (refine & rename)
   * 2023- metastanza-devel
+    * Test Color Genarator → (move to togostanza-utils)
     * under development metastanzas
   * TODO
     * metastanza
