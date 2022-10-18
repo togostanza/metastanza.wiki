@@ -10,6 +10,7 @@ Welcome to the metastanza wiki!
 ## 2022年度のTODO
 
 * ClickUp から戻す
+* レポジトリの整理と更新
   * metastanza-legacy
     * Barchart
     * Hash table
@@ -30,13 +31,12 @@ Welcome to the metastanza wiki!
     * Graph 2D arc layout + Graph 2D circle layout → 名前
     * Graph 2D force layout → 名前 (ForceGraph?)
 　　　　　　　　* Graph 3D circle layout → 名前
-    * Hash table
+    * Hash table → KeyValue
     * Heatmap
     * Linechart-D3 → Linechart
     * Ontology browser
-    * Pagination table
+    * Pagination table + Scroll table → Table
     * Scorecard
-    * Scroll table
     * Sunburst
     * Text
     * Tree-D3
