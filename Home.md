@@ -66,10 +66,8 @@ Welcome to the MetaStanza Wiki!
       * Time series → (parse tick label as datetime)
       * Group by span (color fore/background)
     * under development metastanzas
-  * TODO
-    * metastanza
       * Sankey
       * Heatmap
-    * openstanza
+    * under development openstanzas
       * PopulationPyramid
 
