@@ -1,5 +1,5 @@
 
-* [[MetaStanza Usage]]
+* [[MetaStanza Usage in Japanese]]
 
 MetaStanza開発に際し、確認するリンクをまとめています。
 
