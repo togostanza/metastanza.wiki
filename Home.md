@@ -1,5 +1,26 @@
 Welcome to the MetaStanza wiki!
 
+## Repositories
+
+* https://github.com/togostanza/togostanza
+  * TogoStanza framework used in MetaStanza
+* https://github.com/togostanza/metastanza
+  * MetaStanza (2022-)
+* https://github.com/togostanza/metastanza-legacy
+  * MetaStanza legacy (2021 version/Vega)
+* https://github.com/togostanza/metastanza-devel
+  * MetaStanza under development
+* https://github.com/togostanza/togostanza-utils
+  * Common utilities for TogoStanza & MetaStanza
+* https://github.com/togostanza/togostanza-data
+  * Standard JSON/API data format and sample data for MetaStanza
+* https://github.com/togostanza/togostanza-themes
+  * Common CSS designes for MetaStanza
+* https://github.com/togostanza/openstanza
+  * Community developed TogoStanza and MetaStanza
+* https://github.com/togostanza/netastanza
+  * NetaStanza (Neta = Joke in Japanese;)
+
 ## Development plan
 
 * Update repositories
@@ -20,14 +41,14 @@ Welcome to the MetaStanza wiki!
     * Breadcrumbs
     * Chord diagram ← (add description)
     * Column tree
-    * Graph 2D arc layout + Graph 2D circle layout → (marge & rename)
+    * Graph 2D arc layout + Graph 2D circle layout → (merge & rename)
     * Graph 2D force layout → ForceGraph (rename)
-　　　　　　　　* Graph 3D circle layout → (rename)
+    * Graph 3D circle layout → (rename)
     * Hash table → KeyValue
     * Heatmap
     * Linechart-D3 → Linechart
     * Ontology browser
-    * Pagination table + Scroll table → Table (marge & rename)
+    * Pagination table + Scroll table → Table (merge & rename)
     * Scorecard
     * Sunburst
     * Text
