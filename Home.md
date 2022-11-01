@@ -57,7 +57,7 @@ Welcome to the MetaStanza Wiki!
     * Tree-D3 → Tree
     * Treemap
     * Venn diagram
-  * metastanza-test
+  * metastanza-experimental
     * Graph 2D arc layout → (discontinue?)
     * Graph 2D grid layout → (layer by category, not by fixed width)
     * Graph 3D grid layout → (discontinue?)
