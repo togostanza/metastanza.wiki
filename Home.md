@@ -43,7 +43,7 @@ Welcome to the MetaStanza Wiki!
     * Chord diagram + Graph 2D circle layout → Chord diagram (merge & rename)
     * Graph 2D force layout → Force graph (rename)
     * Graph 3D circle layout → Layered graph (rename)
-    * Hash table → KeyValue
+    * Hash table → KeyValue (Keyvalue table, Attributes table, Property table, Entry table ...? not yet sure)
     * Heatmap
     * Linechart-D3 → Linechart
     * Named map → (D3)
