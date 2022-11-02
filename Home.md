@@ -24,7 +24,7 @@ Welcome to the MetaStanza Wiki!
 ## Development plan
 
 * Update repositories
-  * metastanza → metastanza-legacy
+  * metastanza (stable) → metastanza-legacy (will be renamed by 2023/3)
     * Barchart
     * Hash table
     * Linechart
@@ -36,7 +36,7 @@ Welcome to the MetaStanza Wiki!
     * Scroll table
     * Text
     * Tree
-  * metastanza-devel → metastanza
+  * metastanza-devel (beta) → metastanza (will be stable by 2023/3)
     * Barchart-D3 → Barchart
     * Breadcrumbs
     * Column tree
@@ -57,7 +57,7 @@ Welcome to the MetaStanza Wiki!
     * Tree-D3 → Tree
     * Treemap
     * Venn diagram
-  * metastanza-experimental
+  * metastanza-experimental (alpha)
     * Graph 2D arc layout → (discontinue?)
     * Graph 2D grid layout → (layer by category, not by fixed width)
     * Graph 3D grid layout → (discontinue?)
