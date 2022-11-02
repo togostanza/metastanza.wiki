@@ -36,7 +36,7 @@ Welcome to the MetaStanza Wiki!
     * Scroll table
     * Text
     * Tree
-  * metastanza-devel (beta) → metastanza (will be stable by 2023/3)
+  * metastanza-devel (beta) → metastanza (will replace stable by 2023/3)
     * Barchart-D3 → Barchart
     * Breadcrumbs
     * Column tree
