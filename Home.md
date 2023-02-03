@@ -67,7 +67,6 @@ Welcome to the MetaStanza Wiki!
       * Group by span (color fore/background)
     * under development metastanzas
       * Sankey
-      * Heatmap
     * under development openstanzas
       * PopulationPyramid
 
